@@ -1,0 +1,16 @@
+# Node dependencies
+node_modules/
+workspace/node_modules/
+workspace/shadcn-ui/node_modules/
+
+# Local build artifacts
+dist/
+build/
+
+# IDE, OS, and system caches
+.DS_Store
+.storage/
+cover/
+.MGXEnv.json
+.MGXTools/
+.timeline.json
